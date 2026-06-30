@@ -1,0 +1,35 @@
+﻿export enum Damage {
+  BLUDGEONING = "BLUDGEONING",
+  PIERCING = "PIERCING",
+  SLASHING = "SLASHING",
+  ACID = "ACID",
+  COLD = "COLD",
+  FIRE = "FIRE",
+  FORCE = "FORCE",
+  LIGHTNING = "LIGHTNING",
+  NECROTIC = "NECROTIC",
+  POISON = "POISON",
+  PSYCHIC = "PSYCHIC",
+  RADIANT = "RADIANT",
+  THUNDER = "THUNDER",
+  MAGIC = "MAGIC",
+}
+
+export const DamageInfo: Record<Damage, { label: string }> = {
+  [Damage.BLUDGEONING]: { label: "Bludgeoning" },
+  [Damage.PIERCING]: { label: "Piercing" },
+  [Damage.SLASHING]: { label: "Slashing" },
+  [Damage.ACID]: { label: "Acid" },
+  [Damage.COLD]: { label: "Cold" },
+  [Damage.FIRE]: { label: "Fire" },
+  [Damage.FORCE]: { label: "Force" },
+  [Damage.LIGHTNING]: { label: "Lightning" },
+  [Damage.NECROTIC]: { label: "Necrotic" },
+  [Damage.POISON]: { label: "Poison" },
+  [Damage.PSYCHIC]: { label: "Psychic" },
+  [Damage.RADIANT]: { label: "Radiant" },
+  [Damage.THUNDER]: { label: "Thunder" },
+  [Damage.MAGIC]: {
+    label: "Bludgeoning, Piercing, and Slashing from nonmagical attacks",
+  },
+};

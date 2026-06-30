@@ -1,0 +1,439 @@
+[
+  {
+    "id": "c_showcase",
+    "name": "Showcase Class",
+    "icon": "",
+    "description": [
+      {
+        "type": "TEXT",
+        "entries": [
+          "This is a class for testing purposes only. It has no real features or abilities, and is used to test the functionality of the app. It should have every supported type of entry, so that they can be tested.",
+          "Also this thing is a TEXT entry and this is its second paragraph. I will try to always write down the type of entry in the description, so anyone can easily see what each type of entry looks like. Also there is an IMAGE entry with a LOCAL source right below this one and another with a URL source right after that. I am kinda running out of things to write here so... Hey, do you wanna read some latin? Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        ]
+      },
+      {
+        "type": "IMAGE",
+        "source": "LOCAL",
+        "image": "class_image"
+      },
+      {
+        "type": "IMAGE",
+        "source": "URL",
+        "image": "https://raw.githubusercontent.com/Trails-Through-Shadows/TTS-API/refs/heads/master/images/characters/elf-knight.png"
+      }
+    ],
+    "traits": {
+      "primaryAbility": [
+        ["DEXTERITY", "WISDOM", "CHARISMA"]
+      ],
+      "hitDie": 20,
+      "savingThrows": ["STRENGTH", "DEXTERITY"],
+      "skills": {
+        "count": 5,
+        "choices": [
+          "ATHLETICS",
+          "ACROBATICS",
+          "INSIGHT",
+          "INTIMIDATION",
+          "SLEIGHT_OF_HAND",
+          "STEALTH",
+          "SURVIVAL"
+        ]
+      },
+      "weapons": [],
+      "armor": ["Light armor", "Medium armor", "All the armor too"],
+      "tools": ["Sure you can use tools"],
+      "equipment": [
+        ["Two crows", "Wand of Testing", "Boots", "Some pants", "Portal gun", "I mean wand", "Some money as well"],
+        ["Some more money"]
+      ]
+    },
+    "multiclass": {
+      "skills": 2,
+      "weapons": ["Rather not so you don't hurt yourself"],
+      "armor": [],
+      "tools": ["All the tools you want", "Some more"]
+    },
+    "featuresTable": {
+      "columns": [
+        {
+          "topLabel": "Super",
+          "label": "Cool Feature",
+          "rows": ["1 Use", "2 Uses", "3 Uses", "4 Uses", "5 Uses", "6 Uses", "Still 6 Uses", "8 Uses", "9 Uses", "10 Uses", "11 Uses", "12 Uses", "13 Uses", "14 Uses", "15 Uses", "16 Uses", "17 Uses", "18 Uses", "19 Uses", "20 Uses"],
+          "align": "CENTER"
+        },
+        {
+          "topLabel": "Not as",
+          "label": "Cool Feature",
+          "rows": ["—", "2", "2", "2", "2", "3", "3", "3", "3", "4", "4", "4", "4", "5", "5", "5", "5", "6", "6", "6"],
+          "align": "CENTER"
+        }
+      ],
+      "caster": "FULL"
+    },
+    "features": [
+      [
+        {
+          "type": "FEATURE",
+          "name": "Feature One",
+          "entries": [
+            {
+              "type": "TEXT",
+              "entries": [
+                "This is a TEXT entry inside a FEATURE entry. The FEATURE entry encapsulates all of the entries there are used to describe the feature itself."
+              ]
+            },
+            {
+              "type": "SUBFEATURE",
+              "name": "Sub",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "This is a SUBFEATURE. It has a name that is written in bold letters at the begining of the text and again encloses other entries (such as this TEXT)."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "SUBFEATURE",
+              "name": "Another Sub",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "You usually put more subfeatures under a feature."
+                  ]
+                },
+                {
+                  "type": "SUBFEATURE",
+                  "name": "Nested Sub",
+                  "entries": [
+                    {
+                      "type": "TEXT",
+                      "entries": [
+                        "You can also have subfeatures under subfeatures. You can nest almost any entry type under any other entry type, so you can have a list, or even an image under a subfeature."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Feature Two",
+          "entries": [
+            {
+              "type": "LIST",
+              "entries": [
+                "And here we have a LIST.",
+                "It takes some lines and just puts them into a simple list format.",
+                "That's it."
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Feature Three",
+          "entries":[
+            {
+              "type": "TEXT",
+              "entries": [
+                "You can of course add images here as well using the IMAGE entry.",
+                "You also automatically gain a Subclass Feature at this level and a Ability Score Increase at the next. Both can be adjusted to be gained at different levels in the source JSON."
+              ]
+            },
+            {
+              "type": "IMAGE",
+              "source": "URL",
+              "image": "https://github.com/Trails-Through-Shadows/TTS-API/blob/master/images/classes/bard.png?raw=true"
+            }
+          ]
+        }
+      ],
+      [],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Feature Four",
+          "entries":[
+            {
+              "type": "TABLE",
+              "name": "A Random Table",
+              "columns":[
+                {
+                  "topLabel": "Upper Label",
+                  "label": "Normal Label",
+                  "rows": [
+                    "This is left",
+                    "Something"
+                  ],
+                  "align": "LEFT",
+                  "break": false
+                },
+                {
+                  "topLabel": "Another",
+                  "label": "Column",
+                  "rows": [
+                    "This is center",
+                    "Something else"
+                  ],
+                  "align": "CENTER",
+                  "break": false
+                },
+                {
+                  "label": "Column 3",
+                  "rows": [
+                    "This is right",
+                    "This one can split onto more lines, so if I have a longer text it can wrap onto the next line and I don't need to scroll."
+                  ],
+                  "align": "RIGHT",
+                  "break": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Feature Five",
+          "entries":[
+            {
+              "type": "NOTE",
+              "name": "A Note",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "This is a NOTE entry. It has a name and once again other entries within it. You can use it to add notes to your features or other entries."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Empty Feature",
+          "entries":[
+          ]
+        }
+      ],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Empty Feature",
+          "entries":[
+          ]
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "type": "FEATURE",
+          "name": "Empty Feature",
+          "entries":[
+          ]
+        }
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "subclassLevels": [3, 6, 12, 16],
+    "asiLevels": [4, 8, 12, 16],
+    "subclasses": [
+      {
+        "id": "sc_test",
+        "name": "Code Monkey",
+        "description": [
+          {
+            "type": "TEXT",
+            "entries": [
+              "You can have subclasses with their own features and abilities. All of the entries that are supported for classes are also supported for subclasses."
+            ]
+          }
+        ],
+        "features": [
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature One",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "This is a subclass feature. It has literally the same structure as a class feature."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Two",
+              "entries": [
+              ]
+            },
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Three",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Four",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Five",
+              "entries": [
+              ]
+            }
+          ]
+        ]
+      },
+        {
+        "id": "sc_test2",
+        "name": "Keyboard Cat",
+        "description": [
+          {
+            "type": "TEXT",
+            "entries": [
+              "You can have subclasses with their own features and abilities. All of the entries that are supported for classes are also supported for subclasses."
+            ]
+          }
+        ],
+        "features": [
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature One",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "This is a subclass feature. It has literally the same structure as a class feature."
+                  ]
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Two",
+              "entries": [
+              ]
+            },
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Three",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Four",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Subclass Feature Five",
+              "entries": [
+              ]
+            }
+          ]
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "id": "r_testing_points",
+        "name": "Testing Points",
+        "categories": [
+          "Common",
+          "Rare",
+          "Legendary"
+        ],
+        "description": [
+          {
+            "type": "TEXT",
+            "entries": [
+              "Here you can see an example of a resource. Resources usually represent a set of features that some classes can choose from."
+            ]
+          }
+        ],
+        "entries": [
+          [
+            {
+              "type": "FEATURE",
+              "name": "Resource Feature Zero",
+              "entries": [
+                {
+                  "type": "TEXT",
+                  "entries": [
+                    "And once again they have the same structure as other entries, so you can have features, subfeatures, notes, tables, images and lists within them."
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "FEATURE",
+              "name": "Resource Feature One",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Resource Feature Two",
+              "entries": [
+              ]
+            }
+          ],
+          [
+            {
+              "type": "FEATURE",
+              "name": "Resource Feature Three",
+              "entries": [
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

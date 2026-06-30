@@ -1,0 +1,11 @@
+﻿export enum Entry {
+  TEXT = "TEXT",
+  IMAGE = "IMAGE",
+  FEATURE = "FEATURE",
+  SUBFEATURE = "SUBFEATURE",
+  LIST = "LIST",
+  NOTE = "NOTE",
+  TABLE = "TABLE",
+  TRAIT = "TRAIT",
+  CREATURE = "CREATURE",
+}

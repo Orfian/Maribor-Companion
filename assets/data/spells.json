@@ -1,0 +1,75 @@
+[
+  {
+    "id": "s_showcase",
+    "name": "Showcase Spell",
+    "icon": "",
+    "source": "",
+    "traits": {
+      "level": 10,
+      "school": "ILLUSION",
+      "castingTime": {
+        "number": 1,
+        "unit": "ACTION",
+        "ritual": true,
+        "specifier": "which you don't need to prepare"
+      },
+      "components": {
+        "verbal": true,
+        "somatic": true,
+        "material": true,
+        "materialsNeeded": "A bit of sawdust and a drop of wine"
+      },
+      "range": {
+        "number": 1,
+        "unit": "MILE",
+        "area": {
+          "shape": "SPHERE",
+          "size": 30,
+          "unit": "FEET"
+        }
+      },
+      "duration": {
+        "number": 50,
+        "unit": "MINUTE",
+        "concentration": true
+      }
+    },
+    "metadata": {
+      "effect": {
+        "damage": ["PIERCING", "PSYCHIC"],
+        "attack": ["RANGED", "MELEE"],
+        "save": ["CONSTITUTION"],
+        "condition": ["STUNNED"]
+      },
+      "tags": ["DAMAGE"],
+      "classes": [
+        {
+          "name": "Showcase Class"
+        }
+      ],
+      "scaling": true,
+      "circle": true
+    },
+    "description": [
+      {
+        "type": "TEXT",
+        "entries": [
+          "The description of each spell can have all the same entries as the description of a class.",
+          "Those entries are displayed in the Showcase Class."
+        ]
+      },
+      {
+        "type": "SUBFEATURE",
+        "name": "At Lower Levels",
+        "entries": [
+          {
+            "type": "TEXT",
+            "entries": [
+              "When you cast this spell using a spell slot of 9th level or lower, you implode."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
